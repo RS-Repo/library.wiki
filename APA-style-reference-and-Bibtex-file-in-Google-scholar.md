@@ -1,0 +1,1 @@
+In this [powerpoint file](https://www.dropbox.com/s/tcnj04ol3enkbz9/Guide%20to%20APA%20and%20Bibtex.pptx?dl=0) you can find a guide on how to get the APA style reference and Bibtex file in Google scholar.
