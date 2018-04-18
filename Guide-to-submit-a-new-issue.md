@@ -1,0 +1,1 @@
+In this [powerpoint file](https://www.dropbox.com/s/aminvtjesrtww2v/Guide%20to%20submit%20a%20new%20issue.pptx?dl=0) you can find a guide on how to to submit a new issue (publication).
